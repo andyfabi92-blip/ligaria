@@ -1,0 +1,19 @@
+{
+  "name": "LigarIA",
+  "short_name": "LigarIA",
+  "description": "Sube una captura de chat y recibe 3 respuestas naturales en el tono que elijas.",
+  "id": "/",
+  "lang": "es",
+  "categories": ["lifestyle", "social"],
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F0F0F0",
+  "theme_color": "#4B39FF",
+  "icons": [
+    { "src": "/icons/192", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/512", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/512", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

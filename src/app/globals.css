@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+  button:focus-visible,
+  a:focus-visible,
+  textarea:focus-visible {
+    outline: 3px solid rgba(75, 57, 255, 0.45);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex w-full items-center justify-center gap-2 rounded-[86px] border border-white/50 px-7 py-4 text-base font-semibold text-white shadow-glow transition active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60;
+    background-image: radial-gradient(120% 160% at 50% -30%, #bcc8ff 0%, #4b39ff 48%);
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-[86px] border border-accent/20 bg-white px-4 py-2 text-sm font-semibold text-ink transition active:scale-[0.97];
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.spinner {
+  animation: spin-slow 0.8s linear infinite;
+}
